@@ -1,32 +1,63 @@
-# Oi, eu sou o **Jean**! 😜
+# 👋 Olá! Eu sou Jean Ribeiro | Hi, I'm Jean Ribeiro!
 
---🎓 Me formei como desenvolvedor, no curso de Desenvolvimento de Sistemas no SENAI Joinville Sul.<br>
--- Atualmente, estou aprendendo React.<br>
+### Desenvolvedor Full-stack | Full-stack Developer
 
+Sou formado em Análise e Desenvolvimento de Sistemas e estou desenvolvendo projetos práticos para aprimorar minhas habilidades em desenvolvimento de software.
 
+I have a degree in Systems Analysis and Development and I'm building practical projects to improve my software development skills.
 
-<a href="https://beacons.ai/JeanC-Ribeiro">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JeanC-Ribeiro&show_icons=true&theme=dark&include_all_commits=true&count_private=true&cache_seconds=0"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeanC-Ribeiro&layout=compact&langs_count=16&theme=dark"/>
-</a>
+---
 
+## 🚀 Sobre mim | About Me
 
-<h2 class="heading-element" dir="auto">Tecnologias que eu uso no meu dia</h2>
+🇧🇷
+- Formado em Análise e Desenvolvimento de Sistemas.
+- Focado em desenvolvimento Full-stack.
+- Interesse em arquitetura de software, segurança e bancos de dados.
+- Sempre buscando aprender e desenvolver projetos reais.
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Jean-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Jean-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Jean-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Jean-MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
- <img align="center" alt="Jean-Bootstrap" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg">
-<img align="center" alt="Jean-PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
+🇺🇸
+- Systems Analysis and Development graduate.
+- Focused on Full-stack development.
+- Interested in software architecture, security and databases.
+- Always learning and building real-world applications.
 
+## 💻 Tecnologias | Technologies
 
-</div><br
+**Currently working with:**
 
-<div> 
-  <a href = "mailto:jeancr3211@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/jean-carlos-ribeiro-9077a5213" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-</div>
-    
+- JavaScript
+- Node.js
+- Express.js
+- PostgreSQL
+- HTML5
+- CSS3
+- Git & GitHub
+
+## 📌 Projetos em destaque | Featured Projects
+
+### TaskFlow
+
+Aplicação Full-stack para gerenciamento de projetos e tarefas.
+
+A Full-stack application for project and task management.
+
+**Principais recursos | Key features:**
+- Authentication and session management.
+- Project and member management.
+- Role-based access control.
+- PostgreSQL database and migrations.
+- Automated testing and security validation.
+- Responsive user interface.
+
+[View TaskFlow on GitHub](https://github.com/JeanC-Ribeiro/TaskFlow)
+
+## 🎯 Objetivos | Goals
+
+Continuar evoluindo como desenvolvedor, aprofundar conhecimentos em tecnologias Full-stack e construir aplicações cada vez mais completas, seguras e bem estruturadas.
+
+Continue growing as a developer, improving my Full-stack skills and building increasingly complete, secure and well-structured applications.
+
+---
+
+*Always learning. Always building. Always improving.* 🚀
