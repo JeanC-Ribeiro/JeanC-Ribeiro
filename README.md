@@ -52,7 +52,7 @@ A Full-stack application for project and task management.
 
 [View TaskFlow on GitHub](https://github.com/JeanC-Ribeiro/TaskFlow)
 
-https://jeanc-ribeiro.github.io/TaskFlow/
+Modo espectador/visualização https://jeanc-ribeiro.github.io/TaskFlow/
 
 ## 🎯 Objetivos | Goals
 
